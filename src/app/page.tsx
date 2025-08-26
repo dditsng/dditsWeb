@@ -73,12 +73,14 @@ export default function Home() {
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {featuredServices.map((service) => (
+            {featuredServices.map((service) => {
+              const Icon = service.icon;
+              return (
               <Card key={service.id} className="flex flex-col transform hover:-translate-y-2 transition-transform duration-300 ease-in-out">
                 <CardHeader>
                   <div className="flex items-center gap-4">
                     <div className="p-3 bg-primary/10 rounded-full">
-                      <service.icon className="h-8 w-8 text-primary" />
+                      <Icon className="h-8 w-8 text-primary" />
                     </div>
                     <CardTitle className="text-xl font-headline">{service.title}</CardTitle>
                   </div>
@@ -87,7 +89,8 @@ export default function Home() {
                   <CardDescription>{service.description}</CardDescription>
                 </CardContent>
               </Card>
-            ))}
+            );
+            })}
           </div>
           <div className="text-center mt-12">
             <Button asChild size="lg" variant="outline">

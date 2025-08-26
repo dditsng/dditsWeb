@@ -11,6 +11,7 @@ import {
 export interface Service {
   id: number;
   icon: LucideIcon;
+  iconName: string;
   title: string;
   description: string;
   specifics: string[];
@@ -20,6 +21,7 @@ export const services: Service[] = [
   {
     id: 1,
     icon: Server,
+    iconName: "Server",
     title: "Managed IT Services",
     description: "Proactive IT management and support to keep your business running smoothly. We handle everything from network monitoring to helpdesk support.",
     specifics: ["24/7 Monitoring", "Helpdesk Support", "Network Security", "Vendor Management"],
@@ -27,6 +29,7 @@ export const services: Service[] = [
   {
     id: 2,
     icon: CloudCog,
+    iconName: "CloudCog",
     title: "Cloud Solutions",
     description: "Leverage the power of the cloud with our expert services, including migration, management, and optimization for platforms like AWS and Azure.",
     specifics: ["Cloud Migration", "Infrastructure as a Service", "Disaster Recovery", "Cloud Backup"],
@@ -34,6 +37,7 @@ export const services: Service[] = [
   {
     id: 3,
     icon: ShieldCheck,
+    iconName: "ShieldCheck",
     title: "Cybersecurity",
     description: "Protect your business from evolving threats with our comprehensive cybersecurity services, from risk assessments to incident response.",
     specifics: ["Threat Detection", "Vulnerability Scanning", "Security Audits", "Employee Training"],
@@ -41,6 +45,7 @@ export const services: Service[] = [
   {
     id: 4,
     icon: Bot,
+    iconName: "Bot",
     title: "IT Consulting",
     description: "Strategic IT guidance to help you make informed technology decisions and align your IT infrastructure with your business goals.",
     specifics: ["IT Strategy", "Digital Transformation", "Technology Roadmaps", "Project Management"],
@@ -48,6 +53,7 @@ export const services: Service[] = [
   {
     id: 5,
     icon: Laptop,
+    iconName: "Laptop",
     title: "Hardware & Software Procurement",
     description: "Streamline your procurement process with our expert assistance in sourcing the right hardware and software for your needs at competitive prices.",
     specifics: ["Vendor Negotiation", "License Management", "Asset Tracking", "Deployment"],
@@ -55,6 +61,7 @@ export const services: Service[] = [
   {
     id: 6,
     icon: MessagesSquare,
+    iconName: "MessagesSquare",
     title: "Unified Communications",
     description: "Integrate your communication channels, including voice, video, and messaging, into a single, efficient platform to enhance collaboration.",
     specifics: ["VoIP Solutions", "Video Conferencing", "Team Messaging", "Contact Center"],

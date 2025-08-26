@@ -1,7 +1,11 @@
 import { ServiceList } from "@/components/service-list";
-import { services } from "@/lib/data";
+import { services, type Service } from "@/lib/data";
+
+type PlainService = Omit<Service, 'icon'>;
 
 export default function ServicesPage() {
+  const plainServices: PlainService[] = services.map(({ icon, ...rest }) => rest);
+
   return (
     <div className="container mx-auto px-4 py-16 md:py-24">
       <div className="text-center mb-12">
@@ -10,7 +14,7 @@ export default function ServicesPage() {
           We offer a comprehensive suite of IT solutions designed to meet the diverse needs of modern businesses.
         </p>
       </div>
-      <ServiceList services={services} />
+      <ServiceList services={plainServices} />
     </div>
   );
 }

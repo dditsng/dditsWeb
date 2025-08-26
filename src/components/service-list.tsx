@@ -1,14 +1,17 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, createElement } from "react";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import type { Service } from "@/lib/data";
 import { Search } from "lucide-react";
+import * as LucideIcons from "lucide-react";
+
+type PlainService = Omit<Service, 'icon'>;
 
 interface ServiceListProps {
-  services: Service[];
+  services: PlainService[];
 }
 
 export function ServiceList({ services }: ServiceListProps) {
@@ -36,12 +39,14 @@ export function ServiceList({ services }: ServiceListProps) {
 
       {filteredServices.length > 0 ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {filteredServices.map(service => (
+          {filteredServices.map(service => {
+            const IconComponent = (LucideIcons as any)[service.iconName] || LucideIcons.HelpCircle;
+            return (
             <Card key={service.id} className="flex flex-col transform hover:-translate-y-2 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-lg">
               <CardHeader>
                   <div className="flex items-center gap-4">
                     <div className="p-3 bg-primary/10 rounded-full">
-                      <service.icon className="h-8 w-8 text-primary" />
+                      {createElement(IconComponent, { className: "h-8 w-8 text-primary" })}
                     </div>
                     <CardTitle className="text-xl font-headline">{service.title}</CardTitle>
                   </div>
@@ -57,7 +62,7 @@ export function ServiceList({ services }: ServiceListProps) {
                 </div>
               </CardFooter>
             </Card>
-          ))}
+          )})}
         </div>
       ) : (
         <div className="text-center py-16">
