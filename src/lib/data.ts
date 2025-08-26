@@ -6,6 +6,8 @@ import {
   Laptop,
   MessagesSquare,
   type LucideIcon,
+  Briefcase,
+  BookUser,
 } from "lucide-react";
 
 export interface Service {
@@ -65,6 +67,22 @@ export const services: Service[] = [
     title: "Unified Communications",
     description: "Integrate your communication channels, including voice, video, and messaging, into a single, efficient platform to enhance collaboration.",
     specifics: ["VoIP Solutions", "Video Conferencing", "Team Messaging", "Contact Center"],
+  },
+  {
+    id: 7,
+    icon: BookUser,
+    iconName: "BookUser",
+    title: "CAC Company Registration",
+    description: "Navigate the complexities of company registration with the Corporate Affairs Commission (CAC). We ensure a smooth and compliant setup for your business.",
+    specifics: ["Name Reservation", "Document Preparation", "Certificate of Incorporation", "Post-Incorporation Support"],
+  },
+  {
+    id: 8,
+    icon: Briefcase,
+    iconName: "Briefcase",
+    title: "Business Consultancy",
+    description: "Expert advice to drive business growth. Our consultancy services cover strategy, market analysis, and operational efficiency to help you succeed.",
+    specifics: ["Business Planning", "Market Research", "Financial Modeling", "Process Improvement"],
   },
 ];
 
