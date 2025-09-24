@@ -1,6 +1,5 @@
 import { Facebook, Linkedin, Twitter } from "lucide-react";
 import Link from "next/link";
-import { Logo } from "../logo";
 
 export function Footer() {
   return (
@@ -9,7 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <Logo className="h-12 w-auto" />
+              <span className="font-bold text-xl">DoubleDigit IT Solutions</span>
             </Link>
             <p className="text-sm text-muted-foreground">
               Providing top-tier IT solutions to empower your business.
