@@ -26,7 +26,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2">
-          <Logo className="h-10 w-auto" />
+          <Logo className="h-8 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
           {navLinks.map((link) => (
@@ -58,7 +58,7 @@ export function Header() {
             <SheetContent side="right">
               <div className="flex flex-col space-y-4">
                 <Link href="/" className="flex items-center gap-2 mb-4" onClick={() => setIsOpen(false)}>
-                  <Logo className="h-10 w-auto" />
+                  <Logo className="h-8 w-auto" />
                 </Link>
                 {navLinks.map((link) => (
                   <Link
