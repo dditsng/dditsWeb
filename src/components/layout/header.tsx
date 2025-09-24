@@ -7,6 +7,7 @@ import { Menu } from "lucide-react";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
+import { Logo } from "../logo";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -24,8 +25,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
-        <Link href="/" className="flex items-center gap-2 font-bold text-lg">
-          DoubleDigit IT
+        <Link href="/" className="flex items-center gap-2">
+          <Logo className="h-10 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
           {navLinks.map((link) => (
@@ -56,8 +57,8 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <div className="flex flex-col space-y-4">
-                <Link href="/" className="flex items-center gap-2 mb-4 font-bold text-lg" onClick={() => setIsOpen(false)}>
-                  DoubleDigit IT
+                <Link href="/" className="flex items-center gap-2 mb-4" onClick={() => setIsOpen(false)}>
+                  <Logo className="h-10 w-auto" />
                 </Link>
                 {navLinks.map((link) => (
                   <Link
