@@ -7,10 +7,27 @@ export function Logo({ className }: { className?: string }) {
       aria-label="DoubleDigit IT Solutions Logo"
     >
       <g transform="scale(1.2)">
-        <path d="M10 10 H 40 Q 60 10, 60 35 V 65 Q 60 90, 40 90 H 10 V 10" fill="#2563EB" />
-        <path d="M65 10 H 95 Q 115 10, 115 35 V 65 Q 115 90, 95 90 H 65 V 10" fill="#10B981" />
-        <path d="M25 80 L 70 20 L 90 50 L 50 95 L 25 80 Z" fill="#2D3748" />
-        <path d="M28 78 L 69 23 L 87 50 L 51 92 L 28 78 Z" stroke="white" strokeWidth="2" fill="none" />
+        {/* Left 'D' shape */}
+        <path d="M10 10 H 30 V 90 H 10 Z" fill="#2563EB" />
+        <path d="M30 10 C 55 10, 55 90, 30 90" fill="#2563EB" />
+
+        {/* Right 'D' shape (mirrored) */}
+        <path d="M110 10 H 90 V 90 H 110 Z" fill="#10B981" />
+        <path d="M90 10 C 65 10, 65 90, 90 90" fill="#10B981" />
+
+        {/* Center checkmark/bolt - white outline */}
+        <path
+          d="M25 80 L 70 20 L 90 50 L 50 95 Z"
+          stroke="white"
+          strokeWidth="6"
+          strokeLinejoin="round"
+          fill="none"
+        />
+        {/* Center checkmark/bolt - black fill */}
+        <path
+          d="M25 80 L 70 20 L 90 50 L 50 95 Z"
+          fill="#2D3748"
+        />
       </g>
       <g transform="translate(130, 0)">
         <text x="5" y="40" fontFamily="Inter, sans-serif" fontSize="32" fontWeight="bold" fill="#2563EB">
